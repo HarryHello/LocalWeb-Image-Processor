@@ -1,0 +1,13 @@
+
+3rdparty/
+build/
+.vscode/
+实验报告/
+assets/
+test/
+*.log
+*.exe
+*.dll
+*.pdb
+*.tmp
+*.temp
